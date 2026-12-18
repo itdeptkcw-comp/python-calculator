@@ -13,6 +13,9 @@ def div(a, b):
     else:
         return a / b
 
+def power(a, b):
+    return a ** b
+
 num_1 = int(input("Enter a number: "))
 num_2 = int(input("Enter a number: "))
 
@@ -20,3 +23,4 @@ print("Addition : ", add(num_1, num_2))
 print("Subtraction : ", sub(num_1, num_2))
 print("Multiplication : ", mul(num_1, num_2))
 print("Division : ", div(num_1, num_2))
+print("Power:", power(num_1, num_2))
